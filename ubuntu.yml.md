@@ -20,7 +20,7 @@ swipe:
       command: 'xdotool key ctrl+alt+Up'
 pinch:
   in:
-    command: 'xdotool key ctrl+plus'
+    command: 'xdotool keydown ctrl click 4 keyup ctrl'
   out:
-     command: 'xdotool key ctrl+minus'
+    command: 'xdotool keydown ctrl click 5 keyup ctrl'
 ```
