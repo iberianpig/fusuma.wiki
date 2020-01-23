@@ -1,4 +1,4 @@
-```
+```yaml
 swipe:
   3: 
     left: 
