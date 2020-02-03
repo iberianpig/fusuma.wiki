@@ -31,7 +31,7 @@ swipe:
         LEFTSHIFT: 
           window: 'prev' # Move window to previous workspace
         LEFTMETA:
-          command: 'xdotool key --clearmodifiers super+ctrl+Right'  # Move window to left side
+          command: 'xdotool key --clearmodifiers super+ctrl+Right'  # Move window to right side
     up:
       command: 'xdotool key super+s' # Workspace overview
       keypress:
