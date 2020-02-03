@@ -1,3 +1,8 @@
+**NOTE: Require to install following plugins**
+* https://github.com/iberianpig/fusuma-plugin-wmctrl
+* https://github.com/iberianpig/fusuma-plugin-keypress
+
+
 ```yaml
 swipe:
   3:
