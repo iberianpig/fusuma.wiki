@@ -1,4 +1,5 @@
-`swipe:
+```
+swipe:
   3: 
     left: 
       command: 'xdotool key Alt_L+Tab'
@@ -35,4 +36,4 @@ threshold:
 interval:
   swipe: 1
   pinch: 1
-`
+```
