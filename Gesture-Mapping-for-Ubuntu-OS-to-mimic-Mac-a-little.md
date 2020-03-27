@@ -1,0 +1,36 @@
+This config.yml is moved from README.md.
+https://github.com/iberianpig/fusuma/pull/123 by [@Rajanpandey](https://github.com/Rajanpandey)
+ 
+```yaml
+swipe:
+  3:
+    left:
+      command: 'xdotool key alt+Shift+Tab'
+    right:
+      command: 'xdotool key alt+Tab'
+    up:
+      command: 'xdotool key super'
+    down:
+      command: 'xdotool key super'
+  4:
+    up:
+      command: 'xdotool key super+m'
+    down:
+      command: 'xdotool key super+m'
+pinch:
+  in:
+    command: 'xdotool key super+a'
+    threshold: 0.1
+  out:
+     command: 'xdotool key super'
+     threshold: 0.1
+
+threshold:
+  swipe: 1
+  pinch: 1
+
+interval:
+  swipe: 1
+  pinch: 1
+
+```
