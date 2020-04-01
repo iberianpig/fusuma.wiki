@@ -8,8 +8,14 @@ swipe:
   3:
     left:
       command: 'xdotool key alt+Right' # History forward
+      keypress:
+        LEFTSHIFT:
+          command: 'xdotool key ctrl+Tab' # Next tab
     right:
       command: 'xdotool key alt+Left' # History back
+      keypress:
+        LEFTSHIFT:
+          command: 'xdotool key ctrl+shift+Tab' # Prev tab
     up:
       command: 'xdotool key ctrl+t' # Open new tab
       keypress:
@@ -57,6 +63,11 @@ pinch:
       command: 'xdotool key super+s' # Workspace overview
 
 rotate:
+  2:
+    clockwise:
+      command: 'xdotool key XF86AudioRaiseVolume' # Volume up
+    counterclockwise:
+      command: 'xdotool key XF86AudioLowerVolume' # Volume down
   3:
     clockwise:
       command: 'xdotool key XF86MonBrightnessUp' # Brightness up
