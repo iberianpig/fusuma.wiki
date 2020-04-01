@@ -9,12 +9,12 @@ swipe:
     left:
       command: 'xdotool key alt+Right' # History forward
       keypress:
-        LEFTSHIFT:
+        LEFTCTRL:
           command: 'xdotool key ctrl+Tab' # Next tab
     right:
       command: 'xdotool key alt+Left' # History back
       keypress:
-        LEFTSHIFT:
+        LEFTCTRL:
           command: 'xdotool key ctrl+shift+Tab' # Prev tab
     up:
       command: 'xdotool key ctrl+t' # Open new tab
