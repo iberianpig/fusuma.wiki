@@ -1,5 +1,6 @@
 #In my case 'XF86AudioLowerVolume' and 'XF86MonBrightnessUp' didn't work properly, so feel free to change to your #system's hotkeys for regulating volume and brightness.
 
+```
 `swipe:`
   `3:`
     `left:`
@@ -91,6 +92,6 @@
       `enable-tap: true # click to tap`
       `enable-dwt: true # disable tap while typing`
       `verbose: true`
-      
+ ```     
       
  
