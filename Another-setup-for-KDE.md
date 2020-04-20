@@ -32,7 +32,7 @@ swipe:
         LEFTCTRL:
             command: 'xdotool key XF86AudioLowerVolume' # Volume down
     right:
-      sendkey: "LEFTCTRL+F1" # Swich to first workspace
+      sendkey: "LEFTCTRL+F1" # Switch to first workspace
       threshold: 0.25
       interval: 0.25
       keypress:
@@ -49,7 +49,7 @@ swipe:
         LEFTCTRL:
             command: 'xdotool key XF86MonBrightnessUp' # Brightness down
 
-            pinch:
+pinch:
     2:
         in:
             command: "xdotool keydown ctrl click 4 keyup ctrl"
