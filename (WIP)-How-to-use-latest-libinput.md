@@ -20,8 +20,9 @@ cd libinput
 # Build and run libinput-debug-events
 ```sh
 git checkout 1.14.1 # specify version you want to test
-meson --prefix=/usr builddir/ -Dlibwacom=false -Ddebug-gui=false -Dtests=false -Ddocumentation=false
+meson --prefix=/usr builddir/ -Dlibwacom=false -Ddebug-gui=false -Dtests=false -Ddocumentation=false --reconfigure
 ninja -C builddir/
+builddir/libinput-list-devices --version # check version
 builddir/libinput-debug-events # execute libinput-debug-events
 ```
 
