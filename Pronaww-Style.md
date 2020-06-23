@@ -1,4 +1,4 @@
-swipe:
+`swipe:
   3: 
     left: 
       command: 'xdotool key alt+Right'
@@ -27,3 +27,4 @@ pinch:
   out:
     command: 'xdotool keydown ctrl key minus keyup ctrl'
 
+`
