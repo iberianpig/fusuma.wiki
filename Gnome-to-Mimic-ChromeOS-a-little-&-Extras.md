@@ -29,7 +29,7 @@ swipe:
       command: "xdotool key XF86AudioNext" 
      
     right: #Prev Sonh
-      sendkey: "xdotool key XF86AudioPrev" 
+      command: "xdotool key XF86AudioPrev" 
      
     up: #Pause
       command: "xdotool key XF86AudioPlay" 
