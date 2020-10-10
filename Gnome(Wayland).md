@@ -1,6 +1,7 @@
 # requirements
 * fusuma-plugin-sendkey(https://github.com/iberianpig/fusuma-plugin-sendkey)
 
+# ~/.config/fusuma/config.yml
 ```yaml
 swipe:
   3:
