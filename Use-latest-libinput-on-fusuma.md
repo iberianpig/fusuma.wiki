@@ -28,7 +28,7 @@ $ builddir/libinput-debug-events # execute libinput-debug-events
 
 
 # Replace input with the built libinput
-
+Add following setting to config.yml
 ```yaml
 plugin:
   inputs:
