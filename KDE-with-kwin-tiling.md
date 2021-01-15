@@ -1,8 +1,9 @@
-A KDE config that uses kwin-tiling, qdbus, and zsh for creating a config inspired in the shortcuts of macOS. 
-NOTE: Require to install following plugins
+A KDE config that uses kwin-tiling, qdbus, and zsh for creating a config inspired in the shortcuts of macOS.
 
-https://github.com/iberianpig/fusuma-plugin-wmctrl
-https://github.com/iberianpig/fusuma-plugin-keypress
+**NOTE: Require to install following plugins**
+* https://github.com/iberianpig/fusuma-plugin-wmctrl
+* https://github.com/iberianpig/fusuma-plugin-keypress
+
 
 ---
 
