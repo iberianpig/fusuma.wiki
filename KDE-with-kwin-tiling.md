@@ -73,4 +73,4 @@ plugin:
       verbose: true
 
 ```
-__*__krohnite has lower CPU usage and looks like is compatible with shortcuts of kwin-tiling, but has some bugs. I recommend kwin-tiling because the config was created and tested with it.
+__*__ krohnite has lower CPU usage and looks like is compatible with shortcuts of kwin-tiling, but has some bugs. I recommend kwin-tiling because the config was created and tested with it.
