@@ -20,12 +20,12 @@ swipe:
       command: 'zsh -c "if xdotool getactivewindow getwindowname | grep Konsole; then xdotool key ctrl+shift+w; else; xdotool key ctrl+w; fi"' # Close tab. MUST BE RUN WITH ZSH, HAS BUGS WITH BASH
   4:
     left:
-      workspace: "next" # Switch to next workspace
+      workspace: "prev" # Switch to previous workspace
       keypress:
         LEFTMETA:
           command: "xdotool key super+shift+H" # Move window to left side
     right:
-      workspace: "prev" # Switch to previous workspace
+      workspace: "next" # Switch to next workspace
       keypress:
         LEFTMETA:
           command: "xdotool key super+shift+L" # Move window to right side
