@@ -30,12 +30,12 @@ swipe:
         LEFTMETA:
           command: "xdotool key super+shift+L" # Move window to right side
     up:
-      command: 'zsh -c "if qdbus org.kde.KWin /Effects activeEffects | grep kwin4_effect_windowaperture; then qdbus org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.toggleDashboard; else; qdbus org.kde.kglobalaccel /component/kwin invokeShortcut \ExposeAll; fi"' # If the desktop is being shown, we return to the windows, else we show all the windows. MUST BE RUN WITH ZSH, HAS BUGS WITH BASH
+      command: 'zsh -c "if qdbus org.kde.KWin /Effects activeEffects | grep kwin4_effect_windowaperture; then qdbus org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.toggleDashboard; else; qdbus org.kde.kglobalaccel /component/kwin invokeShortcut \ExposeAll; fi"' # If the desktop is being shown, we stop doing it, else we show all the windows. MUST BE RUN WITH ZSH, HAS BUGS WITH BASH
       keypress:
         LEFTMETA:
           command: "xdotool key super+shift+K" # Move window to upside
     down:
-      command: "qdbus org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.toggleDashboard" # Show desktop
+      command: 'zsh -c "if qdbus org.kde.KWin /Effects activeEffects | grep presentwindows; then qdbus org.kde.kglobalaccel /component/kwin invokeShortcut \ExposeAll; else; qdbus org.kde.plasmashell /PlasmaShell org.kde.PlasmaShell.toggleDashboard; fi"' # If we are on presentwindows, we stop it, else we show the desktop. MUST BE RUN WITH ZSH, HAS BUGS WITH BASH
       keypress:
         LEFTMETA:
           command: "xdotool key super+shift+J" # Move window to downside
