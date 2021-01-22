@@ -3,7 +3,7 @@ A KDE config that uses [kwin-tiling](https://store.kde.org/p/1112554) / [krohnit
 **NOTE: Require to install following plugins**
 * https://github.com/iberianpig/fusuma-plugin-wmctrl
 * https://github.com/iberianpig/fusuma-plugin-keypress
-
+* https://github.com/iberianpig/fusuma-plugin-tap
 
 ---
 
