@@ -13,7 +13,7 @@ swipe:
       command: 'xdotool key ctrl+alt+Left'  # Workspace left
   3:
     up:
-      command: 'xdotool key ctrl+space'  # Launch ulaucher if installed
+      command: 'xdotool key ctrl+space'  # Launch ulaucher
     down:
       command: 'xdotool key super+d'  # Show Desktop
     right:
