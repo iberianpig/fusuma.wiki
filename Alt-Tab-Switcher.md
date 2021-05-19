@@ -1,4 +1,5 @@
 Require Fusuma v2 or later
+
 ```yaml
 swipe:
   3:
