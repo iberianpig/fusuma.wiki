@@ -9,7 +9,7 @@ swipe:
       window:
         maximized: toggle
     down:
-      command: "xcdotool key super+h" #hide
+      command: "xdotool key super+h" #hide
     
   4:
     left:
