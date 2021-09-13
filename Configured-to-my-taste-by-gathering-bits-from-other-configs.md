@@ -1,3 +1,4 @@
+```
 swipe:
   3:
     left:
@@ -41,4 +42,8 @@ plugin:
       show-keycodes: true
 interval:
   pinch: 0.5
+```
+install the following
+https://github.com/iberianpig/fusuma-plugin-wmctrl
+https://github.com/iberianpig/fusuma-plugin-keypress
   
