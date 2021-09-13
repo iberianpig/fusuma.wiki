@@ -1,6 +1,3 @@
-I personally think this would maximize productivity when coding
-
-```
 swipe:
   3:
     left:
@@ -8,9 +5,10 @@ swipe:
     right:
       command: "xdotool key alt+Tab" 
     up:
-      command: "xdotool key super"
+      window:
+        maximized: toggle
     down:
-      command: "xdotool key super" 
+      command: "xcdotool key super+h" #hide
     
   4:
     left:
@@ -19,21 +17,18 @@ swipe:
         LEFTSHIFT: 
           window: 'prev' # nove window to prev
         LEFTCTRL:
-          command: 'xdotool key --clearmodifiers super+ctrl+Left' # Move window to left side
+          command: 'xdotool key super+Left' # Move window to left side
     right:
       command: "xdotool key ctrl+alt+Down" # Switch to next
       keypress:
         LEFTSHIFT: 
           window: 'next' # Move window to next
         LEFTCTRL:
-          command: 'xdotool key --clearmodifiers super+ctrl+Right'  # Move window to right side
+          command: 'xdotool key super+Right'  # Move window to right side
     up:
-      command:
-        window:
-          maximized: 'add'
+      command: "xdotool key super"
     down:
-      window: 
-        maximized: 'remove'
+      command: "xdotool key super" 
 
 pinch:
   in:
@@ -46,6 +41,4 @@ plugin:
       show-keycodes: true
 interval:
   pinch: 0.5
-#required packages: keyPress, workspace..
-```
-
+  
