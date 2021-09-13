@@ -49,5 +49,6 @@ plugin:
       show-keycodes: true
 interval:
   pinch: 0.5
+#required packages: keyPress, workspace..
 ```
 
