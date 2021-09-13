@@ -4,13 +4,13 @@ I personally think this would maximize productivity when coding
 swipe:
   3:
     left:
-      command: "xdotool key alt+Shift+Tab" # History forward
+      command: "xdotool key alt+Shift+Tab" 
     right:
-      command: "xdotool key alt+Tab" # History back
+      command: "xdotool key alt+Tab" 
     up:
-      command: "xdotool key super" # Activity
+      command: "xdotool key super"
     down:
-      command: "xdotool key super" # Activity
+      command: "xdotool key super" 
     
   4:
     left:
