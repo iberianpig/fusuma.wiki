@@ -14,30 +14,27 @@ swipe:
     
   4:
     left:
-      command: "xdotool key ctrl+alt+Down" # Switch to next workspace
+      command: "xdotool key ctrl+alt+Up" # Switch to prev
       keypress:
         LEFTSHIFT: 
-          window: 'next' # Move window to next workspace
-        LEFTMETA:
+          window: 'prev' # nove window to prev
+        LEFTCTRL:
           command: 'xdotool key --clearmodifiers super+ctrl+Left' # Move window to left side
     right:
-      command: "xdotool key ctrl+alt+Up" # Switch to previous workspace
+      command: "xdotool key ctrl+alt+Down" # Switch to next
       keypress:
         LEFTSHIFT: 
-          window: 'prev' # Move window to previous workspace
-        LEFTMETA:
+          window: 'next' # Move window to next
+        LEFTCTRL:
           command: 'xdotool key --clearmodifiers super+ctrl+Right'  # Move window to right side
     up:
-      command: 'xdotool key Control_L+F10' # Workspace overview
-      keypress:
-        LEFTMETA:
-          window:
-            maximized: 'toggle' # Toggle Maximize/Unmaximize Window
+      command:
+        window:
+          maximized: 'add'
     down:
-      command: 'xdotool key Shift_L+Alt_L+Tab' #aaaaa
-      keypress:
-        LEFTMETA:
-          window: 'close' # Close window
+      window: 
+        maximized: 'remove'
+
 pinch:
   in:
     command: "xdotool keydown ctrl click 4 keyup ctrl" # Zoom in
