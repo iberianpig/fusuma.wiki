@@ -47,5 +47,7 @@ plugin:
   inputs:
     libinput_command_input:
       show-keycodes: true
+interval:
+  pinch: 0.5
 ```
 
