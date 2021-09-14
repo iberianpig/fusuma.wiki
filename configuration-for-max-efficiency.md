@@ -13,23 +13,21 @@ swipe:
     
   4:
     left:
-      command: "xdotool key ctrl+alt+Up" # Switch to prev
+      command: "xdotool key super+Left" # Move window to left side
       keypress:
         LEFTSHIFT: 
           window: 'prev' # nove window to prev
-        LEFTCTRL:
-          command: 'xdotool key super+Left' # Move window to left side
+          
     right:
-      command: "xdotool key ctrl+alt+Down" # Switch to next
+      command: "xdotool key super+Right"  # Move window to right side
       keypress:
         LEFTSHIFT: 
-          window: 'next' # Move window to next
-        LEFTCTRL:
-          command: 'xdotool key super+Right'  # Move window to right side
+          window: 'next' # Move window to next      
+         
     up:
-      command: "xdotool key super"
+      command: "xdotool key ctrl+alt+Up" # Switch to prev
     down:
-      command: "xdotool key super" 
+      command: "xdotool key ctrl+alt+Down" # Switch to next
 
 pinch:
   in:
@@ -42,6 +40,7 @@ plugin:
       show-keycodes: true
 interval:
   pinch: 0.5
+  
 ```
 install the following
 https://github.com/iberianpig/fusuma-plugin-wmctrl
