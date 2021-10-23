@@ -1,3 +1,9 @@
+* Drag with three fingers to select a string.
+* Hold down the Control key and Shift key while dragging to open Google-Chrome and translate on DeepL.
+
+__require `fusuma-plugin-keypress` `xsel`__
+
+
 ```yaml
 swipe:
   3:
