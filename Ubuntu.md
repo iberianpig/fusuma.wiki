@@ -25,5 +25,5 @@ pinch:
     command: 'xdotool keydown ctrl click 5 keyup ctrl'
 hold:
   4:
-    command: "xdotool key super" # Activity
+    command: 'xdotool key super' # Activity
 ```
