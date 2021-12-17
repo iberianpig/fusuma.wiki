@@ -41,7 +41,7 @@ swipe:
           window:
             maximized: 'toggle' # Toggle Maximize/Unmaximize Window
     down:
-      command: 'xdotool key Shift_L+Alt_L+Tab' #aaaaa
+      command: 'xdotool key Control_L+F12' #minimise all windows
       keypress:
         LEFTMETA:
           window: 'close' # Close window
