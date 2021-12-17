@@ -8,9 +8,9 @@ Modifications to Kohei Yamada's post for kde support
 ```yaml
 swipe:
   4:
-    left:
-      command: 'xdotool key alt+Right' # History forward
     right:
+      command: 'xdotool key alt+Right' # History forward
+    left:
       command: 'xdotool key alt+Left' # History back
     up:
       command: 'xdotool key ctrl+t' # Open new tab
