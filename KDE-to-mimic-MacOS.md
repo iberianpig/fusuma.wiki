@@ -58,13 +58,6 @@ pinch:
     out:
       command: 'xdotool key super+s' # Workspace overview
 
-rotate:
-  3:
-    clockwise:
-      command: 'xdotool key XF86MonBrightnessUp' # Brightness up
-    counterclockwise:
-      command: 'xdotool key XF86MonBrightnessDown' # Brightness down
-
 plugin: 
   inputs:
     libinput_command_input: # options for lib/plugin/inputs/libinput_command_input
