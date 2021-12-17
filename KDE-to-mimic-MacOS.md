@@ -7,7 +7,7 @@ Modifications to Kohei Yamada's post for kde support
 
 ```yaml
 swipe:
-  3:
+  4:
     left:
       command: 'xdotool key alt+Right' # History forward
     right:
@@ -19,7 +19,7 @@ swipe:
           command: 'xdotool key --clearmodifiers ctrl+shift+t' # Open last closed tab
     down:
       command: 'xdotool key ctrl+w' # Close tab
-  4:
+  3:
     left:
       workspace: 'next' # Switch to next workspace
       keypress:
