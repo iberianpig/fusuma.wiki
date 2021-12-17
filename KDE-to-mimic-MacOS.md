@@ -1,10 +1,11 @@
 Modifications to Kohei Yamada's post for kde support
 
+
 **NOTE: Require to install following plugins**
 * https://github.com/iberianpig/fusuma-plugin-wmctrl
 * https://github.com/iberianpig/fusuma-plugin-keypress
 
-
+Then add the following to config (`nano ~/.config/fusuma/config.yml`):
 ```yaml
 swipe:
   4:
