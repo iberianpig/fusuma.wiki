@@ -1,6 +1,6 @@
 Tested on mid 2012 Macbook Pro 13-inch
 
-```
+```yaml
 swipe:
   4:
     up:
