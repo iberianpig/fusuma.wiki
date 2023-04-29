@@ -42,7 +42,7 @@ hold:
   2:
     command: "xdotool key super" # Window overview
   3:
-    command: "xdotool keydown super keyup super keydown super keyup super" # workspace overview
+    command: "xdotool keydown super keyup super keydown super keyup super" # Workspace overview
   4:
     command: "xdotool key F5" # Refresh the tab
     
