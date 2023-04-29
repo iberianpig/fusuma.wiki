@@ -32,7 +32,7 @@ swipe:
       command: "xdotool key ctrl+w" # Close the tap
       
 pinch:	
-  2:
+  3:
     in:
       command: "xdotool key super+Up" # Maximize window
     out:
