@@ -1,5 +1,5 @@
 Modifications to Kohei Yamada's post for kde support
-kp
+
 
 **NOTE: Require to install following plugins**
 * https://github.com/iberianpig/fusuma-plugin-wmctrl
