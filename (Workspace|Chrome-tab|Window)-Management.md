@@ -27,9 +27,9 @@ swipe:
       end:
         command:  "xdotool keyup ctrl"
     up:
-      command: "xdotool key ctrl+t" # Open new tap
+      command: "xdotool key ctrl+t" # Open new tab
     down:
-      command: "xdotool key ctrl+w" # Close the tap
+      command: "xdotool key ctrl+w" # Close the tab
       
 pinch:	
   3:
