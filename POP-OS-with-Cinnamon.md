@@ -1,6 +1,6 @@
 Pinch to zoom tested with DELL XPS 9360
 
-```
+```yaml
 swipe:
   4:
     up:
