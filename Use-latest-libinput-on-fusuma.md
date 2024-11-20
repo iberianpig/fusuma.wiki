@@ -6,10 +6,7 @@ ref: https://wayland.freedesktop.org/libinput/doc/latest/building.html
 # Install dependencies
 
 ```sh
-$ sudo apt install ninja-build meson
-$ sudo apt install libudev-dev
-$ sudo apt install libevdev-dev
-$ sudo apt install libmtdev-dev
+$ sudo apt install ninja-build meson libudev-dev libevdev-dev libmtdev-dev
 ```
 
 # Clone sources
