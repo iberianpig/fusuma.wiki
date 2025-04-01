@@ -1,7 +1,3 @@
-# Build and Test latest libinput-tools
-
-ref: https://wayland.freedesktop.org/libinput/doc/latest/building.html
-
 Refer to the official docs:  
 https://wayland.freedesktop.org/libinput/doc/latest/building.html
 
@@ -48,7 +44,7 @@ Once you have built the libinput binary with the new libinput-command option, up
 
 Add the following setting:
 
-```
+```yaml
 plugin:
   inputs:
     libinput_command_input:
